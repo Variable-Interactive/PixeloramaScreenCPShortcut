@@ -1,0 +1,10 @@
+{
+"author": "Variable",
+"description": "Shortcut for screen color picker.",
+"display_name": "ScreenCPShortcut - Shortcut for screen color picker",
+"license": "MIT",
+"name": "ScreenCPShortcut",
+"nodes": ["Main.tscn"],
+"supported_api_versions": [8],
+"version": "0.1"
+}
