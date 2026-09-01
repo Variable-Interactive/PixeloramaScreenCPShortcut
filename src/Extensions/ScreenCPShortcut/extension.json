@@ -5,6 +5,6 @@
 "license": "MIT",
 "name": "ScreenCPShortcut",
 "nodes": ["Main.tscn"],
-"supported_api_versions": [8],
-"version": "0.1"
+"supported_api_versions": [9],
+"version": "0.2"
 }

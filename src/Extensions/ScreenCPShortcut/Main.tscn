@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://bgcoj8e48wbn"]
+[gd_scene format=3 uid="uid://bgcoj8e48wbn"]
 
 [ext_resource type="Script" uid="uid://b0meoc7maywxw" path="res://src/Extensions/ScreenCPShortcut/Main.gd" id="1"]
 
-[node name="Main" type="Node"]
+[node name="Main" type="Node" unique_id=1131000117]
 script = ExtResource("1")
